@@ -1,0 +1,7 @@
+/vigie_spark_operator/__init__.py
+/vigie_spark_operator/compat.py
+/vigie_spark_operator/labels.py
+/vigie_spark_operator/models.py
+/vigie_spark_operator/operator.py
+/vigie_spark_operator/retry.py
+/vigie_spark_operator/shutdown.py
