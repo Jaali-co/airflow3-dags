@@ -1,0 +1,35 @@
+{
+  "fichier_versions": ".env",
+  "kubernetes": {
+    "pyspark": {
+      "compte_de_service": "spark-operator-spark",
+      "namespace": "airflow3-spark-jobs"
+    },
+    "python": {
+      "compte_de_service": "airflow-task",
+      "namespace": "airflow3-python-jobs"
+    }
+  },
+  "projet": "test",
+  "secret_registre": "harbor-pull",
+  "traitements": [
+    {
+      "nom": "calcul",
+      "type": "pyspark",
+      "image": "harbor.jaali.dev/vigie/test-calcul",
+      "cle": "test-calcul"
+    },
+    {
+      "nom": "calcul-2",
+      "type": "pyspark",
+      "image": "harbor.jaali.dev/vigie/test-calcul-2",
+      "cle": "test-calcul-2"
+    },
+    {
+      "nom": "calcul-3",
+      "type": "pyspark",
+      "image": "harbor.jaali.dev/vigie/test-calcul-3",
+      "cle": "test-calcul-3"
+    }
+  ]
+}
